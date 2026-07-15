@@ -34,11 +34,6 @@ This portfolio demonstrates my skills in **functional testing**, **test case des
 
 ---
 
-## Project Structure
-
-
----
-
 ## Test Cases (Quick Overview)
 
 | ID | Title | Module | Type | Tags |
